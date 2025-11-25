@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fe71ed34-3bd2-4c94-a12d-81d116759c23">
+  <producedTypes>
+    <objectType typeId="7ab787e7-b4a3-490b-99a3-37945c980544" valueTypeId="91cc0bad-5ddb-4a26-9a2d-f132f9e96037"/>
+    <refType typeId="5f24503b-ff90-4386-b383-aaa4d97cd61a" valueTypeId="c30db895-1e30-46d3-aa74-332c9427387a"/>
+    <selectionType typeId="0bcf56f6-5711-4687-8e52-23bf596759a7" valueTypeId="1f3511cc-227f-44e8-92de-9585dea97339"/>
+    <listType typeId="87467a14-53c0-40f8-a29d-32f2f2708837" valueTypeId="14f20857-582a-4df6-9d4e-56b44ca83ca2"/>
+    <managerType typeId="9913c62e-1835-4ed9-aacf-1df24b626f89" valueTypeId="86a66fdf-b289-4163-b6ed-3ca119e1cb5e"/>
+  </producedTypes>
+  <name>Клиенты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Клиенты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Клиенты.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Клиенты.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
