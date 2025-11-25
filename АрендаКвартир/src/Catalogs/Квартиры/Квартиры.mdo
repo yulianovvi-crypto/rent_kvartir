@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="27c26808-1b21-4e01-9830-9effd9cb814d">
+  <producedTypes>
+    <objectType typeId="9176a1fa-4095-4bee-b023-8d3362a8d41e" valueTypeId="a6c26937-bab3-4079-b718-00648a414e97"/>
+    <refType typeId="43e68151-0087-45ce-a986-36f75c3f9654" valueTypeId="d5c19189-5865-4202-8002-71dd2f28216c"/>
+    <selectionType typeId="984e1d6d-ec01-402e-8fbf-6dff4cfc411e" valueTypeId="d3ff9468-81b8-476c-a2f9-96944a9f029c"/>
+    <listType typeId="da3e43fa-e97e-4a79-85f8-1d7cea9ad019" valueTypeId="32d8a19b-8f32-4925-a863-ed629e98e84c"/>
+    <managerType typeId="2030ee9f-0f29-4e7d-b8bb-fc7d8f5e8801" valueTypeId="635fdab2-7577-4a90-b2c5-96e2bdc2ae83"/>
+  </producedTypes>
+  <name>Квартиры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Квартиры</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Квартиры.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Квартиры.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Квартира</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

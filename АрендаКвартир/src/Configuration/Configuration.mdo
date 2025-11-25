@@ -39,5 +39,8 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <catalogs>Catalog.Договоры</catalogs>
+  <catalogs>Catalog.Квартиры</catalogs>
   <catalogs>Catalog.Клиенты</catalogs>
+  <enums>Enum.ВидыДоговоров</enums>
 </mdclass:Configuration>
